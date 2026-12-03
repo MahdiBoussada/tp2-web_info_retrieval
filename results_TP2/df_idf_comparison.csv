@@ -1,0 +1,5 @@
+Term,DF,IDF-1 (log10(N/df)),IDF-2 (log10(1 + N/df))
+information,3,0.124939,0.367977
+retrieval,3,0.124939,0.367977
+system,3,0.124939,0.367977
+model,2,0.30103,0.477121
