@@ -2,11 +2,11 @@
 
 ## Repository Structure
 ```text
-IR-TP2-Term-Weighting/
+tp2-web_info_retrieval/
 ├── README.md
+├── TP2_WEB_INFORMATION_RETREIVAL_Brahim_Mehdi_Boussada.ipynb
 ├── requirements.txt
-├── tp2_term_weighting.ipynb
-└── results/
+└── results_TP2/
     ├── tf_matrix.csv
     ├── normalized_tf_matrix.csv
     ├── df_idf_comparison.csv
