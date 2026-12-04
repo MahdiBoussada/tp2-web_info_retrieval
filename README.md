@@ -19,8 +19,8 @@ tp2-web_info_retrieval/
    ```bash
    pip install -r requirements.txt
    ```
-2. Open `tp2_term_weighting.ipynb` in Google Colab or Jupyter Notebook and run all cells sequentially.
-3. All CSV matrices and tables are exported automatically into `results/`.
+2. Open `TP2_WEB_INFORMATION_RETREIVAL_Brahim_Mehdi_Boussada.ipynb` in Google Colab or Jupyter Notebook and run all cells sequentially.
+3. All CSV matrices and tables are exported automatically into `results_TP2/`.
 
 ## Functions Implemented from Scratch
 - `compute_tf(document)`: Counts raw term occurrences using `collections.Counter`.
